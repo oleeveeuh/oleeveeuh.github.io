@@ -48,6 +48,26 @@ const techMark = tech => {
   if (name.includes("pytest")) return "✓";
   if (name.includes("llm") || name.includes("agent")) return "◎";
   if (name.includes("matplotlib")) return "∿";
+  // prebreak — the agent-engine entry's marks
+  if (name.includes("claude")) return "cl";
+  if (name.includes("tool-use loop")) return "↻";
+  if (name.includes("packet")) return "¶";
+  if (name.includes("claim verification")) return "≡";
+  if (name.includes("web_search")) return "gw";
+  if (name.includes("refusal")) return "⊘";
+  if (name.includes("lead:supply")) return "⇄";
+  if (name.includes("prompt & packet")) return "❯";
+  if (name.includes("langfuse")) return "lf";
+  if (name.includes("typescript")) return "ts";
+  if (name.includes("pnpm")) return "nd";
+  if (name.includes("zod")) return "z";
+  if (name.includes("vitest")) return "vt";
+  if (name.includes("mutation-checked")) return "μ";
+  if (name.includes("eslint")) return "es";
+  if (name.includes("hash-chained")) return "♯";
+  if (name.includes("authorization")) return "$";
+  if (name.includes("receipt")) return "☰";
+  if (name.includes("deepseek")) return "ds";
   return "⌘";
 };
 const techChip = tech => `<span class="tech-chip"><span aria-hidden="true">${esc(techMark(tech))}</span>${esc(tech)}</span>`;
